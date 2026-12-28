@@ -66,7 +66,7 @@ coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-androi
 datastore = { module = "androidx.datastore:datastore", version = "1.0.0" }
 
 # design
-design-constraintlayout = { module = "androidx.constraintlayout:constraintlayout-compose", version = "1.0.1" }
+design-constraintlayout = { module = "androidx.constraintlayout:constraintlayout-compose", version = "1.1.2" }
 
 # destinations
 destinations = { module = "io.github.raamcosta.compose-destinations:animations-core", version.ref = "destinations" }
